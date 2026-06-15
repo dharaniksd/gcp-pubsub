@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: gcp-pubsub
+#  cloud:
+#    gcp:
+#      project-id: your-gcp-project-id
+#      credentials:
+#        location: file:/path/to/service-account-key.json
+
+
+  cloud:
+    gcp:
+      project-id: spring-messaging-service
+
+gcp:
+  pubsub:
+    topic: demo-topic
+    subscription: demo-subscription
+
+server:
+  port: 8080
